@@ -193,7 +193,8 @@ function App() {
 export default App;
 ```
 main.jsx
-``import React from 'react';
+```
+import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App.jsx';
 
@@ -202,7 +203,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <App />
   </React.StrictMode>,
 );
-`
 
 ```
 index.html
@@ -219,8 +219,9 @@ index.html
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-
 ```
+
+
 
 ## OUTPUT
 
